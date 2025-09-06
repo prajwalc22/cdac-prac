@@ -1,0 +1,2 @@
+Final amount: 550
+Final amount after fees change: 580
